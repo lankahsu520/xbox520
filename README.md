@@ -18,7 +18,7 @@
 
 > 因為個人的空間有限，只展示幾個常使用的。
 >
-> 如果版本有差異，請將網路抓取的 *.tar.gz 放至 `PJ_DOWNLOAD=${PJ_ROOT_DIR}/downloads`，再更改如 `PJ_OPENSSL_VERSION=openssl-OpenSSL_1_1_1k`、`PJ_UTILX9_VERSION=utilx9-3.2.0`。
+> 如果版本有差異，請將網路抓取的 *.tar.gz 放至 `PJ_DOWNLOAD=${PJ_ROOT_DIR}/downloads`，再更改如 `PJ_OPENSSL_VERSION=openssl-OpenSSL_1_1_1k`、`PJ_UTILSX9_VERSION=utilsX9-4.0.0`。
 
 > 有的人會提出問題：「為什麼不用 git 的方式，動態抓取」。
 >
@@ -53,7 +53,7 @@
 #### - [mosquitto](https://mosquitto.org) (PJ_HAS_MOSQUITTO)
 
 #### - [openssl](https://www.openssl.org) (PJ_HAS_OPENSSL)
-#### - [utilx9](https://github.com/lankahsu520/utilx9) (PJ_HAS_UTILX9)
+#### - [utilsX9](https://github.com/lankahsu520/utilsX9) (PJ_HAS_UTILSX9)
 
 > 本人開發
 
@@ -111,10 +111,10 @@
 > 目前的專案
 > ★: default
 
-|      | File               | Target             | Host               | Toolchain                       | Desc                      |
-| ---- | ------------------ | ------------------ | ------------------ | ------------------------------- | ------------------------- |
-| ★    | UTILX9_X86.conf    | ubuntu / raspberry | ubuntu / raspberry | gcc                             | run binaries on x86       |
-|      | UTILX9_IMX8MM.conf | imx8mmevk          | ubuntu             | fsl-imx-xwayland_6.12-walnascar | run binaries on imx8mmevk |
+|      | File                | Target             | Host               | Toolchain                       | Desc                      |
+| ---- | ------------------- | ------------------ | ------------------ | ------------------------------- | ------------------------- |
+| ★    | UTILSX9_X86.conf    | ubuntu / raspberry | ubuntu / raspberry | gcc                             | run binaries on x86       |
+|      | UTILSX9_IMX8MM.conf | imx8mmevk          | ubuntu             | fsl-imx-xwayland_6.12-walnascar | run binaries on imx8mmevk |
 
 # 4. Build
 
@@ -130,7 +130,7 @@ $ cd xbox520
 ## 4.2. configure
 
 ```bash
-$ . confs/UTILX9_X86.conf
+$ . confs/UTILSX9_X86.conf
 ```
 
 ## 4.3. make, make install
@@ -143,10 +143,10 @@ $ make
 $ make install
 # 編譯後的檔案都會放入 ${SDK_ROOT_DIR}
 $ echo ${SDK_ROOT_DIR}
-/work/xbox520/install/UTILX9_X86
+/work/xbox520/install/UTILSX9_X86
 
 $ tree -L 1 ${SDK_ROOT_DIR}
-/work/xbox520/install/UTILX9_X86
+/work/xbox520/install/UTILSX9_X86
 ├── bin
 ├── etc
 ├── include
@@ -171,10 +171,10 @@ $ tree -L 1 ${SDK_ROOT_DIR}
 $ make romfs
 # 編譯後的檔都會放入 ${HOMEX_ROOT_DIR}
 $ echo ${HOMEX_ROOT_DIR}
-/work/xbox520/install/UTILX9_X86_rootfs
+/work/xbox520/install/UTILSX9_X86_rootfs
 
 $ tree -L 1 ${HOMEX_ROOT_DIR}
-/work/xbox520/install/UTILX9_X86_rootfs
+/work/xbox520/install/UTILSX9_X86_rootfs
 ├── bin
 ├── etc
 ├── include
@@ -329,9 +329,9 @@ LDFLAGS=-Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now
 ### 5.2.3. Create a new conf
 
 ```bash
-$ cp confs/UTILX9_X86.conf confs/UTILX9_IMX8MM.conf
+$ cp confs/UTILSX9_X86.conf confs/UTILSX9_IMX8MM.conf
 # 依前一章節之變數進行修改
-$ vi confs/UTILX9_IMX8MM.conf
+$ vi confs/UTILSX9_IMX8MM.conf
 ```
 
 ### 5.2.4. Build imx8mm
@@ -339,16 +339,16 @@ $ vi confs/UTILX9_IMX8MM.conf
 > 相關步驟如 `4. Build`
 
 ```bash
-$ . confs/UTILX9_IMX8MM.conf
+$ . confs/UTILSX9_IMX8MM.conf
 $ make
 $ make romfs
 $ tree -L 3 ${SDK_ROOT_DIR}
 $ tree -L 3 ${HOMEX_ROOT_DIR}
 $ file ${HOMEX_ROOT_DIR}/bin/util_123
-/work/xbox520/install/UTILX9_IMX8MM_rootfs/bin/util_123: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=d275752f2629c66d76db043874f3ecda85b09e1d, for GNU/Linux 5.15.0, stripped
+/work/xbox520/install/UTILSX9_IMX8MM_rootfs/bin/util_123: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=d275752f2629c66d76db043874f3ecda85b09e1d, for GNU/Linux 5.15.0, stripped
 
 $ file ${HOMEX_ROOT_DIR}/bin/usbHunter
-/work/xbox520/install/UTILX9_IMX8MM_rootfs/bin/usbHunter: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=3a01e46189d0e3097cb6d3f872746c9952ca88c4, for GNU/Linux 5.15.0, stripped
+/work/xbox520/install/UTILSX9_IMX8MM_rootfs/bin/usbHunter: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=3a01e46189d0e3097cb6d3f872746c9952ca88c4, for GNU/Linux 5.15.0, stripped
 ```
 
 # 6. Documentation

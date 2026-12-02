@@ -1,8 +1,8 @@
-#SOURCE=utilx9-3.2.0
-SOURCE=$(PJ_UTILX9_VERSION)
-#utilx9
+#SOURCE=utilsX9-3.2.0
+SOURCE=$(PJ_UTILSX9_VERSION)
+#utilsX9
 #crontab api, queue api, socket server/client, dbus api, http/SOAP/ONVIF client, json api, led api, multicast server/client, ping api, cpu and proc info, ssh client/tunnel, thread api, tty read/write api, ubox api, uci api, usb api, uv api, WS-Discovery api, jqx (json reader).
-#https://github.com/lankahsu520/utilx9
+#https://github.com/lankahsu520/utilsX9
 
 TOP = $(shell pwd)
 PWD = $(shell pwd)

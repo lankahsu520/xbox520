@@ -222,7 +222,7 @@ ifneq ("$(PJ_PREFIX_S2_DIR)", "")
 	#$(PJ_SH_CP) $(SDK_LIB_DIR)/libmxml.so* $(PJ_PREFIX_S2_DIR)
 	#$(PJ_SH_CP) $(SDK_LIB_DIR)/libjansson.so* $(PJ_PREFIX_S2_DIR)
 	$(PJ_SH_CP) $(PJ_USR_VENDOR_DIR)/ZWave/x86/set_x86.sh $(PJ_PREFIX_S2_DIR)
-	$(PJ_SH_CP) $(SDK_LIB_DIR)/libutilx9.so $(PJ_PREFIX_S2_DIR)
+	$(PJ_SH_CP) $(SDK_LIB_DIR)/libutilsx9.so $(PJ_PREFIX_S2_DIR)
 endif
 
 home_install:

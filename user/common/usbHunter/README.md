@@ -5,7 +5,7 @@
 
 # 2. Depend on
 
-#### - [utilx9](https://github.com/lankahsu520/utilx9)
+#### - [utilsX9](https://github.com/lankahsu520/utilsX9)
 #### - [libusb](https://github.com/libusb/libusb)
 
 # 3. Current Status

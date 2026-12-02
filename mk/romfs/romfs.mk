@@ -310,8 +310,8 @@ ROMFSDIRS_LIBS_$(PJ_HAS_LIBBACKTRACE) += $(PJ_LIBS_DIR)/libbacktrace
 #********************************************************************************
 #** ROMFSDIRS_yes (Lanka) - ROMFSDIRS_LIBS_yes (cp XXX to /home) **
 #********************************************************************************
-#** tools (utilx9) **
-ROMFSDIRS_LIBS_$(PJ_HAS_UTILX9) += $(PJ_LIBS_DIR)/utilx9
+#** tools (utilsX9) **
+ROMFSDIRS_LIBS_$(PJ_HAS_UTILSX9) += $(PJ_LIBS_DIR)/utilsX9
 
 #** tools (beeX/mctt) **
 ROMFSDIRS_LIBS_$(PJ_HAS_BEEX) += $(PJ_LIBS_DIR)/beeX

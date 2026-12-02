@@ -110,8 +110,8 @@ LIB_ARY = []
 dep_yuarel = cc.find_library('yuarel', required : false)
 LIB_ARY += dep_yuarel
 
-dep_utilx9 = cc.find_library('utilx9', required : false)
-LIB_ARY += dep_utilx9
+dep_utilsX9 = cc.find_library('utilsX9', required : false)
+LIB_ARY += dep_utilsX9
 
 dep_dbus_handler = cc.find_library('dbus_handler', dirs: LIB_DIR_ARY, required : false)
 LIB_ARY += dep_dbus_handler

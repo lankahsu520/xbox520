@@ -3,9 +3,9 @@
 #********************************************************************************
 LIBX_yes=
 
-#** tools (utilx9) **
-LIBX_$(PJ_HAS_UTILX9) += $(PJ_LIBS_DIR)/utilx9
-LIBS_CHECK_$(PJ_HAS_UTILX9) += $(SDK_LIB_DIR)/libutilx9.so
+#** tools (utilsX9) **
+LIBX_$(PJ_HAS_UTILSX9) += $(PJ_LIBS_DIR)/utilsX9
+LIBS_CHECK_$(PJ_HAS_UTILSX9) += $(SDK_LIB_DIR)/libutilsx9.so
 
 #** tools (beeX/mctt) **
 LIBX_$(PJ_HAS_BEEX) += $(PJ_LIBS_DIR)/beeX

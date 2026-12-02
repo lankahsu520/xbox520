@@ -1,6 +1,6 @@
-ifeq ("$(PJ_HAS_UTILX9)", "yes")
-ifneq ("$(wildcard $(SDK_LIB_DIR)/libutilx9.so)","")
-LIBS_yes += -lutilx9
+ifeq ("$(PJ_HAS_UTILSX9)", "yes")
+ifneq ("$(wildcard $(SDK_LIB_DIR)/libutilsx9.so)","")
+LIBS_yes += -lutilsx9
 endif
 endif
 
